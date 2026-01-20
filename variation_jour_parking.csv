@@ -1,0 +1,141 @@
+parking;jour_semaine;taux_occupation
+Antigone;Friday;42.974198047419804
+Antigone;Monday;42.02469639759159
+Antigone;Saturday;45.928548439008686
+Antigone;Sunday;35.265989240884636
+Antigone;Thursday;43.20471098713776
+Antigone;Tuesday;41.24476987447699
+Antigone;Wednesday;43.45188284518829
+Circe;Friday;19.041666666666668
+Circe;Monday;15.207317073170731
+Circe;Saturday;18.416666666666664
+Circe;Sunday;7.982993197278912
+Circe;Thursday;23.425925925925927
+Circe;Tuesday;17.70625
+Circe;Wednesday;17.308333333333334
+Comedie;Friday;65.77560240963855
+Comedie;Monday;41.720540699382894
+Comedie;Saturday;57.110171455050974
+Comedie;Sunday;39.516228178018196
+Comedie;Thursday;44.80142793395806
+Comedie;Tuesday;46.829819277108435
+Comedie;Wednesday;47.96310240963855
+Corum;Friday;64.98263888888889
+Corum;Monday;41.224593495934954
+Corum;Saturday;60.67307692307692
+Corum;Sunday;39.804421768707485
+Corum;Thursday;49.52932098765432
+Corum;Tuesday;52.1875
+Corum;Wednesday;46.36979166666667
+Euromedecine;Friday;73.84937238493724
+Euromedecine;Monday;70.21124604551484
+Euromedecine;Saturday;65.56163501770196
+Euromedecine;Sunday;62.33455725386389
+Euromedecine;Thursday;70.32388036572137
+Euromedecine;Tuesday;67.11297071129707
+Euromedecine;Wednesday;56.71548117154812
+Europa;Friday;33.05132543711224
+Europa;Monday;34.59205150427139
+Europa;Saturday;25.85578550045555
+Europa;Sunday;17.62491798749957
+Europa;Thursday;49.01297236322617
+Europa;Tuesday;40.16074450084602
+Europa;Wednesday;35.80372250423012
+Foch;Friday;3.23252688172043
+Foch;Monday;10.62155782848151
+Foch;Saturday;18.65694789081886
+Foch;Sunday;10.826201448321264
+Foch;Thursday;25.555555555555557
+Foch;Tuesday;14.387096774193548
+Foch;Wednesday;32.70564516129032
+Gambetta;Friday;67.43178466076695
+Gambetta;Monday;59.73990934599612
+Gambetta;Saturday;66.03982300884955
+Gambetta;Sunday;54.60538197579917
+Gambetta;Thursday;62.51229105211406
+Gambetta;Tuesday;63.39601769911504
+Gambetta;Wednesday;62.068584070796454
+Garcia Lorca;Friday;12.34375
+Garcia Lorca;Monday;11.573170731707316
+Garcia Lorca;Saturday;7.096153846153846
+Garcia Lorca;Sunday;3.1785714285714284
+Garcia Lorca;Thursday;20.055555555555557
+Garcia Lorca;Tuesday;15.95625
+Garcia Lorca;Wednesday;12.20625
+Gare;Friday;46.011178861788615
+Gare;Monday;46.66864961332541
+Gare;Saturday;41.3842636022514
+Gare;Sunday;34.11212045793928
+Gare;Thursday;75.03952122854561
+Gare;Tuesday;75.02286585365854
+Gare;Wednesday;79.79420731707317
+Gaumont EST;Friday;32.11009174311927
+Gaumont EST;Monday;32.11009174311927
+Gaumont EST;Saturday;32.11009174311927
+Gaumont EST;Sunday;32.11009174311927
+Gaumont EST;Thursday;32.11009174311927
+Gaumont EST;Tuesday;32.11009174311927
+Gaumont EST;Wednesday;32.11009174311927
+Gaumont OUEST;Friday;98.0
+Gaumont OUEST;Monday;98.0
+Gaumont OUEST;Saturday;98.0
+Gaumont OUEST;Sunday;98.0
+Gaumont OUEST;Thursday;98.0
+Gaumont OUEST;Tuesday;98.0
+Gaumont OUEST;Wednesday;98.0
+Mosson;Friday;44.791666666666664
+Mosson;Monday;26.226948245092206
+Mosson;Saturday;30.780956848030016
+Mosson;Sunday;26.97237431557989
+Mosson;Thursday;46.635049683830175
+Mosson;Tuesday;32.77439024390244
+Mosson;Wednesday;28.65853658536585
+Occitanie;Friday;39.86449864498645
+Occitanie;Monday;40.214158239143366
+Occitanie;Saturday;24.921826141338336
+Occitanie;Sunday;15.666168906587025
+Occitanie;Thursday;52.91779584462511
+Occitanie;Tuesday;43.857723577235774
+Occitanie;Wednesday;41.28455284552846
+Pitot;Friday;31.694915254237287
+Pitot;Monday;31.694915254237287
+Pitot;Saturday;31.694915254237287
+Pitot;Sunday;31.694915254237287
+Pitot;Thursday;31.69491525423729
+Pitot;Tuesday;31.694915254237287
+Pitot;Wednesday;31.694915254237287
+Sabines;Friday;54.76608187134503
+Sabines;Monday;49.75609756097561
+Sabines;Saturday;44.61538461538461
+Sabines;Sunday;37.9735051915503
+Sabines;Thursday;65.5880441845354
+Sabines;Tuesday;55.58771929824561
+Sabines;Wednesday;54.29824561403509
+Sablassou;Friday;25.93447669305189
+Sablassou;Monday;24.55756483686209
+Sablassou;Saturday;12.86787091536432
+Sablassou;Sunday;4.620106617845027
+Sablassou;Thursday;41.278217531515686
+Sablassou;Tuesday;33.67414248021108
+Sablassou;Wednesday;28.153034300791557
+Saint Jean Le Sec;Friday;24.005847953216374
+Saint Jean Le Sec;Monday;23.970902866923407
+Saint Jean Le Sec;Saturday;20.964912280701753
+Saint Jean Le Sec;Sunday;16.90655209452202
+Saint Jean Le Sec;Thursday;36.03638726445744
+Saint Jean Le Sec;Tuesday;28.0
+Saint Jean Le Sec;Wednesday;26.228070175438596
+Triangle;Friday;36.86635944700461
+Triangle;Monday;36.86635944700461
+Triangle;Saturday;36.86635944700461
+Triangle;Sunday;36.86635944700461
+Triangle;Thursday;36.86635944700461
+Triangle;Tuesday;36.86635944700461
+Triangle;Wednesday;36.86635944700461
+Vicarello;Friday;53.255208333333336
+Vicarello;Monday;44.05487804878049
+Vicarello;Saturday;42.09735576923077
+Vicarello;Sunday;28.252551020408163
+Vicarello;Thursday;48.032407407407405
+Vicarello;Tuesday;47.34375
+Vicarello;Wednesday;40.859375

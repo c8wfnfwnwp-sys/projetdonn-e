@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAÉ Données – Parkings & Vélos (Montpellier)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>SAÉ Données – Parkings voitures & vélos (Montpellier)</h1>
+    <p class="meta">
+      <strong>Auteur :</strong> EL HADJI MODA SECK & ELJILALI ANAS.   
+      <strong>Période :</strong> 09/01/2026 → 15/01/2026
+    </p>
+    <p>
+      Cette page synthétise les résultats de l’étude : occupation des parkings voitures,
+      disponibilité des stations vélos, et fonctionnement du relais voiture ↔ vélo.
+    </p>
+
+    <div class="links">
+      <a href="RAPPORT FINAL.pdf" target="_blank">📄 Rapport (PDF)</a>
+      <a href="../diaporama.pdf" target="_blank">🖥️ Diaporama (PDF)</a>
+      <a href="DONNE/" target="_blank">📦 Données (dossier /data)</a>
+     
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <h2>1) Méthodologie (résumé)</h2>
+      <ol>
+        <li>Collecte des données open data (CSV).</li>
+        <li>Nettoyage : formats date/heure, cohérence des valeurs, harmonisation des noms.</li>
+        <li>Calcul d’indicateurs : occupation voiture (%) et disponibilité vélo (%).</li>
+        <li>Analyses temporelles (heure, jour) et analyses comparatives (parking/station).</li>
+        <li>Analyse du relais : station la plus proche + disponibilité au moment des pics.</li>
+        <li>Analyse de relation (corrélations) selon les secteurs.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>2) Résultats – Parkings voitures</h2>
+
+      <h3>2.1 Évolution horaire moyenne</h3>
+      <p>
+        L’occupation augmente fortement en matinée, reste élevée entre 10h et 16h
+        (pic vers 13h), puis diminue en soirée.
+      </p>
+      <figure>
+        <img src="PHOTO-2026-01-19-21-11-45.jpg" alt="Évolution horaire moyenne voitures">
+        <figcaption>Figure V1 — Évolution horaire du taux moyen d’occupation des parkings voitures.</figcaption>
+      </figure>
+
+      <h3>2.2 Occupation moyenne par jour</h3>
+      <p>
+        Les jours ouvrés sont plus chargés que le week-end, avec un pic le jeudi.
+        Le dimanche est la journée la moins occupée.
+      </p>
+      <figure>
+        <img src="PHOTO-2026-01-19-21-14-11.jpg" alt="Occupation moyenne par jour">
+        <figcaption>Figure V2 — Taux d’occupation moyen par jour de la semaine.</figcaption>
+      </figure>
+
+      <h3>2.3 Analyses par parking (exemples)</h3>
+      <p>
+        Les parkings présentent des profils très différents : saturation permanente (Gaumont OUEST),
+        pics en journée (Euromédecine), occupation soutenue (Gambetta), intermodalité (Gare), etc.
+      </p>
+
+      <div class="grid">
+        <figure>
+          <img src="parking_Gaumont OUEST_horaire.png" alt="Parking Gaumont OUEST">
+          <figcaption>Figure V3 — Parking Gaumont OUEST (saturation quasi permanente).</figcaption>
+        </figure>
+        <figure>
+          <img src="parking_Euromedecine_horaire.png" alt="Parking Euromédecine">
+          <figcaption>Figure V4 — Parking Euromédecine (pics en journée).</figcaption>
+        </figure>
+        <figure>
+          <img src="parking_Gambetta_horaire.png" alt="Parking Gambetta">
+          <figcaption>Figure V5 — Parking Gambetta (occupation soutenue).</figcaption>
+        </figure>
+        <figure>
+          <img src="parking_Gare_horaire.png" alt="Parking Gare">
+          <figcaption>Figure V6 — Parking Gare (profil multimodal).</figcaption>
+        </figure>
+        <figure>
+          <img src="parking_Corum_horaire.png" alt="Parking Corum">
+          <figcaption>Figure V7 — Parking Corum (profil culturel/événementiel).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>3) Résultats – Stations vélos</h2>
+      <p>
+        La disponibilité globale peut paraître stable, mais certaines stations (souvent centrales)
+        sont régulièrement en tension, ce qui impacte la fiabilité du service.
+      </p>
+
+      <figure>
+        <img src="PHOTO-2026-01-19-21-19-49.jpg" alt="Disponibilité horaire moyenne vélos">
+        <figcaption>Figure B1 — Évolution horaire moyenne du taux de disponibilité des vélos.</figcaption>
+      </figure>
+
+      <h3>Stations représentatives</h3>
+      <div class="grid">
+        <figure>
+          <img src="velo_Comédie_horaire.png" alt="Station Comédie">
+          <figcaption>Figure B2 — Station Comédie (tensions régulières).</figcaption>
+        </figure>
+        <figure>
+          <img src="velo_Corum_horaire.png" alt="Station Corum">
+          <figcaption>Figure B3 — Station Corum (tensions fréquentes).</figcaption>
+        </figure>
+        <figure>
+          <img src="velo_Halles_Castellane_horaire.png" alt="Station Halles Castellane">
+          <figcaption>Figure B4 — Halles Castellane (cas critique à investiguer).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>4) Relais voiture ↔ vélo</h2>
+      <p>
+        Le relais n’est pas uniforme : certains secteurs sont robustes, d’autres montrent
+        une disponibilité vélo insuffisante lors des pics de saturation automobile.
+      </p>
+
+      <div class="grid">
+        <figure>
+          <img src="Gambetta_relais_voiture_velo.png" alt="Relais Gambetta">
+          <figcaption>Figure R1 — Relais Gambetta (station proche, tension vélo fréquente).</figcaption>
+        </figure>
+        <figure>
+          <img src="Gare_relais_voiture_velo.png" alt="Relais Gare">
+          <figcaption>Figure R2 — Relais Gare (intermodalité plus robuste).</figcaption>
+        </figure>
+        <figure>
+          <img src="Corum_relais_voiture_velo.png" alt="Relais Corum">
+          <figcaption>Figure R3 — Relais Corum (disponibilité vélo parfois très faible).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>5) Corrélations (voiture ↔ vélo)</h2>
+      <p>
+        Les relations observées varient selon les secteurs. Une corrélation négative signifie
+        que lorsque l’occupation voiture augmente, la disponibilité vélo tend à diminuer
+        (mais la corrélation ne prouve pas une causalité).
+      </p>
+
+      <figure>
+        <img src="Gambetta_relais_voiture_velo.png" alt="Corrélation Gambetta">
+        <figcaption>Figure C1 — Exemple de corrélation (Gambetta).</figcaption>
+      </figure>
+
+      <p class="note">
+        Les corrélations des autres parkings sont disponibles en annexe du rapport et/ou
+        dans le dossier <code>figures/</code>.
+      </p>
+    </section>
+
+    <section>
+      <h2>6) Conclusion & recommandations</h2>
+      <ul>
+        <li>Adapter la gestion selon les profils : saturation permanente vs pics.</li>
+        <li>Renforcer la redistribution et/ou la capacité vélo sur les stations critiques.</li>
+        <li>Améliorer le relais autour des parkings stratégiques (stations proches + vélos disponibles).</li>
+        <li>Étendre l’étude sur une période plus longue (saisonnalité, météo, événements).</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <p>Projet réalisé dans un cadre pédagogique (SAÉ). Données : Open Data Montpellier.</p>
+  </footer>
+</body>
+</html>

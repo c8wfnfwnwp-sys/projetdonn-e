@@ -1,0 +1,21 @@
+station;moyenne;ecart_type;variance;min;max
+Halles Castellane;0.0;0.0;0.0;0.0;0.0
+Corum;17.09;12.93;167.3;0.0;58.33
+Comédie;20.15;13.09;171.3;0.0;55.0
+Foch;20.65;12.22;149.32;12.5;50.0
+Louis Blanc;21.06;13.64;186.07;0.0;56.25
+Gambetta;24.4;15.2;231.15;12.5;50.0
+Médiathèque Emile Zola;26.3;20.88;436.16;0.0;75.0
+Rondelet;27.91;16.18;261.65;0.0;50.0
+Rue Jules Ferry - Gare Saint-Roch;29.12;17.74;314.6;0.0;66.67
+Nombre d Or;36.17;13.93;194.12;6.25;56.25
+Antigone centre;37.73;17.88;319.65;0.0;75.0
+Emile Combes;42.49;15.3;234.08;12.5;75.0
+Place Albert 1er - St Charles;42.52;13.83;191.36;18.52;66.67
+Plan Cabanes;44.02;13.91;193.38;25.0;83.33
+Observatoire;45.79;27.78;771.48;12.5;100.0
+Boutonnet;59.43;31.39;985.3;16.67;108.33
+Hôtel de Ville;67.72;10.95;120.0;43.75;87.5
+Port Marianne;67.97;9.28;86.13;56.25;93.75
+Les Aubes;72.94;12.81;164.05;37.5;100.0
+Beaux-Arts;74.79;5.12;26.24;62.5;81.25

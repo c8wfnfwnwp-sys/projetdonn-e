@@ -1,0 +1,461 @@
+station;heure;taux_disponibilite_velo
+Antigone centre;0;40.278333333333336
+Antigone centre;2;47.223333333333336
+Antigone centre;3;22.223333333333333
+Antigone centre;4;34.723333333333336
+Antigone centre;5;38.09571428571429
+Antigone centre;6;35.715714285714284
+Antigone centre;7;33.33375
+Antigone centre;8;35.00066666666667
+Antigone centre;9;35.41625
+Antigone centre;10;40.104375
+Antigone centre;11;35.4175
+Antigone centre;12;37.25588235294118
+Antigone centre;13;39.287142857142854
+Antigone centre;14;36.668
+Antigone centre;15;37.5
+Antigone centre;16;35.9375
+Antigone centre;17;33.333333333333336
+Antigone centre;18;37.96333333333334
+Antigone centre;19;35.41625
+Antigone centre;20;39.81388888888889
+Antigone centre;21;41.02538461538462
+Antigone centre;22;41.66625
+Antigone centre;23;41.11066666666667
+Beaux-Arts;0;75.0
+Beaux-Arts;2;75.0
+Beaux-Arts;3;77.08333333333333
+Beaux-Arts;4;76.04166666666667
+Beaux-Arts;5;74.10714285714286
+Beaux-Arts;6;76.33928571428571
+Beaux-Arts;7;74.21875
+Beaux-Arts;8;75.0
+Beaux-Arts;9;73.4375
+Beaux-Arts;10;75.78125
+Beaux-Arts;11;76.04166666666667
+Beaux-Arts;12;73.8970588235294
+Beaux-Arts;13;75.0
+Beaux-Arts;14;73.75
+Beaux-Arts;15;74.609375
+Beaux-Arts;16;74.609375
+Beaux-Arts;17;74.30555555555556
+Beaux-Arts;18;73.95833333333333
+Beaux-Arts;19;74.21875
+Beaux-Arts;20;75.0
+Beaux-Arts;21;74.51923076923077
+Beaux-Arts;22;74.609375
+Beaux-Arts;23;75.0
+Boutonnet;0;54.63111111111111
+Boutonnet;2;52.776666666666664
+Boutonnet;3;55.55666666666667
+Boutonnet;4;63.88833333333333
+Boutonnet;5;60.712857142857146
+Boutonnet;6;66.66499999999999
+Boutonnet;7;66.66499999999999
+Boutonnet;8;64.44266666666667
+Boutonnet;9;66.66499999999999
+Boutonnet;10;60.936875
+Boutonnet;11;63.88833333333333
+Boutonnet;12;63.72411764705882
+Boutonnet;13;63.09428571428571
+Boutonnet;14;60.834
+Boutonnet;15;61.980000000000004
+Boutonnet;16;55.729375
+Boutonnet;17;51.85111111111111
+Boutonnet;18;53.239999999999995
+Boutonnet;19;59.37375
+Boutonnet;20;57.40722222222222
+Boutonnet;21;52.565384615384616
+Boutonnet;22;55.209375
+Boutonnet;23;58.89
+Comédie;0;26.944444444444443
+Comédie;2;21.666666666666668
+Comédie;3;15.0
+Comédie;4;15.833333333333334
+Comédie;5;12.142857142857142
+Comédie;6;12.857142857142858
+Comédie;7;12.5
+Comédie;8;13.666666666666666
+Comédie;9;11.875
+Comédie;10;12.1875
+Comédie;11;10.833333333333334
+Comédie;12;10.294117647058824
+Comédie;13;13.571428571428571
+Comédie;14;13.0
+Comédie;15;12.5
+Comédie;16;24.6875
+Comédie;17;26.11111111111111
+Comédie;18;32.5
+Comédie;19;28.75
+Comédie;20;30.833333333333332
+Comédie;21;28.076923076923077
+Comédie;22;28.75
+Comédie;23;26.333333333333332
+Corum;0;13.886666666666665
+Corum;2;16.66333333333333
+Corum;3;11.113333333333335
+Corum;4;11.11
+Corum;5;9.522857142857143
+Corum;6;14.284285714285716
+Corum;7;13.541250000000002
+Corum;8;14.999333333333334
+Corum;9;17.70625
+Corum;10;19.27
+Corum;11;20.139166666666668
+Corum;12;19.117058823529412
+Corum;13;20.23857142857143
+Corum;14;22.500999999999998
+Corum;15;21.355
+Corum;16;19.271250000000002
+Corum;17;24.073333333333334
+Corum;18;17.128333333333334
+Corum;19;17.7075
+Corum;20;17.128333333333334
+Corum;21;18.587692307692308
+Corum;22;15.62375
+Corum;23;11.110000000000001
+Emile Combes;0;41.666666666666664
+Emile Combes;2;54.166666666666664
+Emile Combes;3;33.333333333333336
+Emile Combes;4;43.75
+Emile Combes;5;42.857142857142854
+Emile Combes;6;41.07142857142857
+Emile Combes;7;42.1875
+Emile Combes;8;44.166666666666664
+Emile Combes;9;40.625
+Emile Combes;10;41.40625
+Emile Combes;11;39.583333333333336
+Emile Combes;12;39.705882352941174
+Emile Combes;13;46.42857142857143
+Emile Combes;14;47.5
+Emile Combes;15;46.875
+Emile Combes;16;46.875
+Emile Combes;17;44.44444444444444
+Emile Combes;18;43.05555555555556
+Emile Combes;19;39.0625
+Emile Combes;20;39.583333333333336
+Emile Combes;21;40.38461538461539
+Emile Combes;22;42.1875
+Emile Combes;23;40.833333333333336
+Foch;0;22.22222222222222
+Foch;2;16.666666666666668
+Foch;3;20.833333333333332
+Foch;4;18.75
+Foch;5;17.857142857142858
+Foch;6;18.75
+Foch;7;17.1875
+Foch;8;17.5
+Foch;9;17.1875
+Foch;10;19.53125
+Foch;11;20.833333333333332
+Foch;12;18.38235294117647
+Foch;13;17.857142857142858
+Foch;14;17.5
+Foch;15;17.1875
+Foch;16;17.96875
+Foch;17;18.055555555555557
+Foch;18;22.916666666666668
+Foch;19;18.75
+Foch;20;25.0
+Foch;21;25.96153846153846
+Foch;22;27.34375
+Foch;23;26.666666666666668
+Gambetta;0;22.916666666666668
+Gambetta;2;25.0
+Gambetta;3;20.833333333333332
+Gambetta;4;22.916666666666668
+Gambetta;5;26.785714285714285
+Gambetta;6;21.428571428571427
+Gambetta;7;25.0
+Gambetta;8;23.333333333333332
+Gambetta;9;25.0
+Gambetta;10;22.65625
+Gambetta;11;22.916666666666668
+Gambetta;12;28.676470588235293
+Gambetta;13;30.357142857142858
+Gambetta;14;31.25
+Gambetta;15;30.46875
+Gambetta;16;25.0
+Gambetta;17;23.61111111111111
+Gambetta;18;20.833333333333332
+Gambetta;19;23.4375
+Gambetta;20;22.916666666666668
+Gambetta;21;22.115384615384617
+Gambetta;22;24.21875
+Gambetta;23;22.5
+Halles Castellane;0;0.0
+Halles Castellane;2;0.0
+Halles Castellane;3;0.0
+Halles Castellane;4;0.0
+Halles Castellane;5;0.0
+Halles Castellane;6;0.0
+Halles Castellane;7;0.0
+Halles Castellane;8;0.0
+Halles Castellane;9;0.0
+Halles Castellane;10;0.0
+Halles Castellane;11;0.0
+Halles Castellane;12;0.0
+Halles Castellane;13;0.0
+Halles Castellane;14;0.0
+Halles Castellane;15;0.0
+Halles Castellane;16;0.0
+Halles Castellane;17;0.0
+Halles Castellane;18;0.0
+Halles Castellane;19;0.0
+Halles Castellane;20;0.0
+Halles Castellane;21;0.0
+Halles Castellane;22;0.0
+Halles Castellane;23;0.0
+Hôtel de Ville;0;67.70833333333333
+Hôtel de Ville;2;66.66666666666667
+Hôtel de Ville;3;72.91666666666667
+Hôtel de Ville;4;70.83333333333333
+Hôtel de Ville;5;70.53571428571429
+Hôtel de Ville;6;70.53571428571429
+Hôtel de Ville;7;71.09375
+Hôtel de Ville;8;70.0
+Hôtel de Ville;9;70.3125
+Hôtel de Ville;10;69.53125
+Hôtel de Ville;11;70.83333333333333
+Hôtel de Ville;12;68.38235294117646
+Hôtel de Ville;13;66.96428571428571
+Hôtel de Ville;14;66.875
+Hôtel de Ville;15;64.453125
+Hôtel de Ville;16;64.453125
+Hôtel de Ville;17;65.27777777777777
+Hôtel de Ville;18;64.58333333333333
+Hôtel de Ville;19;66.40625
+Hôtel de Ville;20;64.58333333333333
+Hôtel de Ville;21;65.86538461538461
+Hôtel de Ville;22;68.75
+Hôtel de Ville;23;69.16666666666667
+Les Aubes;0;72.91666666666667
+Les Aubes;2;83.33333333333333
+Les Aubes;3;75.0
+Les Aubes;4;79.16666666666667
+Les Aubes;5;78.57142857142857
+Les Aubes;6;75.89285714285714
+Les Aubes;7;81.25
+Les Aubes;8;79.16666666666667
+Les Aubes;9;81.25
+Les Aubes;10;76.5625
+Les Aubes;11;72.91666666666667
+Les Aubes;12;70.58823529411765
+Les Aubes;13;67.85714285714286
+Les Aubes;14;67.5
+Les Aubes;15;67.96875
+Les Aubes;16;72.65625
+Les Aubes;17;75.0
+Les Aubes;18;76.38888888888889
+Les Aubes;19;73.4375
+Les Aubes;20;65.27777777777777
+Les Aubes;21;68.26923076923077
+Les Aubes;22;67.96875
+Les Aubes;23;70.83333333333333
+Louis Blanc;0;26.041666666666668
+Louis Blanc;2;25.0
+Louis Blanc;3;20.833333333333332
+Louis Blanc;4;18.75
+Louis Blanc;5;16.071428571428573
+Louis Blanc;6;15.178571428571429
+Louis Blanc;7;12.5
+Louis Blanc;8;15.0
+Louis Blanc;9;12.5
+Louis Blanc;10;16.015625
+Louis Blanc;11;16.145833333333332
+Louis Blanc;12;19.852941176470587
+Louis Blanc;13;23.214285714285715
+Louis Blanc;14;22.5
+Louis Blanc;15;22.65625
+Louis Blanc;16;20.703125
+Louis Blanc;17;20.13888888888889
+Louis Blanc;18;23.26388888888889
+Louis Blanc;19;21.09375
+Louis Blanc;20;25.0
+Louis Blanc;21;25.48076923076923
+Louis Blanc;22;28.90625
+Louis Blanc;23;26.666666666666668
+Médiathèque Emile Zola;0;29.166666666666668
+Médiathèque Emile Zola;2;27.083333333333332
+Médiathèque Emile Zola;3;8.333333333333334
+Médiathèque Emile Zola;4;16.666666666666668
+Médiathèque Emile Zola;5;18.75
+Médiathèque Emile Zola;6;17.410714285714285
+Médiathèque Emile Zola;7;17.96875
+Médiathèque Emile Zola;8;18.333333333333332
+Médiathèque Emile Zola;9;21.09375
+Médiathèque Emile Zola;10;26.953125
+Médiathèque Emile Zola;11;26.041666666666668
+Médiathèque Emile Zola;12;27.205882352941178
+Médiathèque Emile Zola;13;28.571428571428573
+Médiathèque Emile Zola;14;28.125
+Médiathèque Emile Zola;15;28.90625
+Médiathèque Emile Zola;16;29.6875
+Médiathèque Emile Zola;17;28.47222222222222
+Médiathèque Emile Zola;18;28.819444444444443
+Médiathèque Emile Zola;19;28.125
+Médiathèque Emile Zola;20;28.125
+Médiathèque Emile Zola;21;33.17307692307692
+Médiathèque Emile Zola;22;31.25
+Médiathèque Emile Zola;23;28.333333333333332
+Nombre d Or;0;38.541666666666664
+Nombre d Or;2;37.5
+Nombre d Or;3;35.416666666666664
+Nombre d Or;4;37.5
+Nombre d Or;5;34.82142857142857
+Nombre d Or;6;38.839285714285715
+Nombre d Or;7;33.59375
+Nombre d Or;8;36.25
+Nombre d Or;9;32.03125
+Nombre d Or;10;37.5
+Nombre d Or;11;37.5
+Nombre d Or;12;33.088235294117645
+Nombre d Or;13;33.92857142857143
+Nombre d Or;14;27.5
+Nombre d Or;15;32.03125
+Nombre d Or;16;32.421875
+Nombre d Or;17;35.416666666666664
+Nombre d Or;18;37.84722222222222
+Nombre d Or;19;36.71875
+Nombre d Or;20;40.625
+Nombre d Or;21;39.42307692307692
+Nombre d Or;22;37.890625
+Nombre d Or;23;38.75
+Observatoire;0;62.5
+Observatoire;2;41.666666666666664
+Observatoire;3;66.66666666666667
+Observatoire;4;41.666666666666664
+Observatoire;5;35.714285714285715
+Observatoire;6;36.607142857142854
+Observatoire;7;34.375
+Observatoire;8;38.333333333333336
+Observatoire;9;34.375
+Observatoire;10;42.1875
+Observatoire;11;41.666666666666664
+Observatoire;12;40.44117647058823
+Observatoire;13;37.5
+Observatoire;14;31.25
+Observatoire;15;34.375
+Observatoire;16;35.9375
+Observatoire;17;40.27777777777778
+Observatoire;18;52.77777777777778
+Observatoire;19;53.125
+Observatoire;20;59.02777777777778
+Observatoire;21;61.53846153846154
+Observatoire;22;54.6875
+Observatoire;23;58.333333333333336
+Place Albert 1er - St Charles;0;44.650555555555556
+Place Albert 1er - St Charles;2;43.21
+Place Albert 1er - St Charles;3;45.68
+Place Albert 1er - St Charles;4;43.21
+Place Albert 1er - St Charles;5;42.32714285714286
+Place Albert 1er - St Charles;6;42.32785714285715
+Place Albert 1er - St Charles;7;41.2025
+Place Albert 1er - St Charles;8;42.961999999999996
+Place Albert 1er - St Charles;9;40.2775
+Place Albert 1er - St Charles;10;43.980624999999996
+Place Albert 1er - St Charles;11;43.211666666666666
+Place Albert 1er - St Charles;12;39.870588235294115
+Place Albert 1er - St Charles;13;39.68285714285714
+Place Albert 1er - St Charles;14;40.370999999999995
+Place Albert 1er - St Charles;15;42.59375
+Place Albert 1er - St Charles;16;42.3625
+Place Albert 1er - St Charles;17;41.565555555555555
+Place Albert 1er - St Charles;18;44.03388888888889
+Place Albert 1er - St Charles;19;40.277499999999996
+Place Albert 1er - St Charles;20;41.974999999999994
+Place Albert 1er - St Charles;21;44.160000000000004
+Place Albert 1er - St Charles;22;43.055625
+Place Albert 1er - St Charles;23;42.96333333333334
+Plan Cabanes;0;42.593333333333334
+Plan Cabanes;2;38.89
+Plan Cabanes;3;55.55666666666667
+Plan Cabanes;4;45.835
+Plan Cabanes;5;45.24
+Plan Cabanes;6;42.85785714285714
+Plan Cabanes;7;45.83375
+Plan Cabanes;8;43.33266666666667
+Plan Cabanes;9;47.917500000000004
+Plan Cabanes;10;44.27125
+Plan Cabanes;11;45.833333333333336
+Plan Cabanes;12;47.54882352941177
+Plan Cabanes;13;44.04714285714285
+Plan Cabanes;14;45.834
+Plan Cabanes;15;45.833125
+Plan Cabanes;16;44.27125
+Plan Cabanes;17;44.44555555555556
+Plan Cabanes;18;43.056666666666665
+Plan Cabanes;19;45.83375
+Plan Cabanes;20;41.20333333333333
+Plan Cabanes;21;40.38461538461539
+Plan Cabanes;22;41.667500000000004
+Plan Cabanes;23;41.66733333333333
+Port Marianne;0;64.58333333333333
+Port Marianne;2;68.75
+Port Marianne;3;70.83333333333333
+Port Marianne;4;70.83333333333333
+Port Marianne;5;69.64285714285714
+Port Marianne;6;71.875
+Port Marianne;7;71.09375
+Port Marianne;8;70.0
+Port Marianne;9;69.53125
+Port Marianne;10;69.53125
+Port Marianne;11;69.27083333333333
+Port Marianne;12;71.32352941176471
+Port Marianne;13;68.75
+Port Marianne;14;70.0
+Port Marianne;15;67.96875
+Port Marianne;16;66.796875
+Port Marianne;17;70.83333333333333
+Port Marianne;18;69.09722222222223
+Port Marianne;19;67.1875
+Port Marianne;20;63.19444444444444
+Port Marianne;21;63.46153846153846
+Port Marianne;22;64.453125
+Port Marianne;23;65.0
+Rondelet;0;31.25
+Rondelet;2;41.666666666666664
+Rondelet;3;18.75
+Rondelet;4;30.208333333333332
+Rondelet;5;30.357142857142858
+Rondelet;6;32.589285714285715
+Rondelet;7;28.90625
+Rondelet;8;30.0
+Rondelet;9;28.90625
+Rondelet;10;28.515625
+Rondelet;11;23.958333333333332
+Rondelet;12;22.794117647058822
+Rondelet;13;25.0
+Rondelet;14;24.375
+Rondelet;15;25.390625
+Rondelet;16;26.953125
+Rondelet;17;24.305555555555557
+Rondelet;18;28.125
+Rondelet;19;25.0
+Rondelet;20;29.166666666666668
+Rondelet;21;28.365384615384617
+Rondelet;22;28.90625
+Rondelet;23;29.583333333333332
+Rue Jules Ferry - Gare Saint-Roch;0;27.776666666666667
+Rue Jules Ferry - Gare Saint-Roch;2;22.223333333333333
+Rue Jules Ferry - Gare Saint-Roch;3;16.666666666666668
+Rue Jules Ferry - Gare Saint-Roch;4;16.668333333333333
+Rue Jules Ferry - Gare Saint-Roch;5;19.050000000000004
+Rue Jules Ferry - Gare Saint-Roch;6;23.810714285714287
+Rue Jules Ferry - Gare Saint-Roch;7;22.9175
+Rue Jules Ferry - Gare Saint-Roch;8;26.111333333333334
+Rue Jules Ferry - Gare Saint-Roch;9;34.375
+Rue Jules Ferry - Gare Saint-Roch;10;38.54125
+Rue Jules Ferry - Gare Saint-Roch;11;34.02916666666667
+Rue Jules Ferry - Gare Saint-Roch;12;31.862352941176468
+Rue Jules Ferry - Gare Saint-Roch;13;34.52285714285714
+Rue Jules Ferry - Gare Saint-Roch;14;29.999000000000002
+Rue Jules Ferry - Gare Saint-Roch;15;33.85375
+Rue Jules Ferry - Gare Saint-Roch;16;33.855000000000004
+Rue Jules Ferry - Gare Saint-Roch;17;29.63111111111111
+Rue Jules Ferry - Gare Saint-Roch;18;30.09388888888889
+Rue Jules Ferry - Gare Saint-Roch;19;23.96
+Rue Jules Ferry - Gare Saint-Roch;20;30.09388888888889
+Rue Jules Ferry - Gare Saint-Roch;21;29.48846153846154
+Rue Jules Ferry - Gare Saint-Roch;22;27.604375
+Rue Jules Ferry - Gare Saint-Roch;23;23.888666666666666

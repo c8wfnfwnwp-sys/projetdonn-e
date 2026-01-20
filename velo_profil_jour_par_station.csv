@@ -1,0 +1,141 @@
+station;jour_semaine;taux_disponibilite_velo
+Antigone centre;Friday;63.54083333333333
+Antigone centre;Monday;32.519999999999996
+Antigone centre;Saturday;42.30538461538462
+Antigone centre;Sunday;8.333877551020409
+Antigone centre;Thursday;44.13814814814815
+Antigone centre;Tuesday;49.37525
+Antigone centre;Wednesday;41.67
+Beaux-Arts;Friday;68.22916666666667
+Beaux-Arts;Monday;76.3719512195122
+Beaux-Arts;Saturday;68.75
+Beaux-Arts;Sunday;74.48979591836735
+Beaux-Arts;Thursday;81.25
+Beaux-Arts;Tuesday;75.0
+Beaux-Arts;Wednesday;80.78125
+Boutonnet;Friday;33.680416666666666
+Boutonnet;Monday;83.33414634146341
+Boutonnet;Saturday;35.096346153846156
+Boutonnet;Sunday;94.89836734693878
+Boutonnet;Thursday;29.62888888888889
+Boutonnet;Tuesday;82.91475
+Boutonnet;Wednesday;35.207499999999996
+Comédie;Friday;40.208333333333336
+Comédie;Monday;13.658536585365853
+Comédie;Saturday;18.846153846153847
+Comédie;Sunday;12.142857142857142
+Comédie;Thursday;12.962962962962964
+Comédie;Tuesday;26.125
+Comédie;Wednesday;25.125
+Corum;Friday;18.404583333333335
+Corum;Monday;3.2507317073170734
+Corum;Saturday;24.037692307692307
+Corum;Sunday;10.203877551020408
+Corum;Thursday;36.727407407407405
+Corum;Tuesday;8.3305
+Corum;Wednesday;25.416249999999998
+Emile Combes;Friday;61.458333333333336
+Emile Combes;Monday;38.41463414634146
+Emile Combes;Saturday;51.92307692307692
+Emile Combes;Sunday;25.255102040816325
+Emile Combes;Thursday;63.888888888888886
+Emile Combes;Tuesday;33.75
+Emile Combes;Wednesday;38.4375
+Foch;Friday;13.541666666666666
+Foch;Monday;41.15853658536585
+Foch;Saturday;13.461538461538462
+Foch;Sunday;20.408163265306122
+Foch;Thursday;13.425925925925926
+Foch;Tuesday;22.1875
+Foch;Wednesday;16.875
+Gambetta;Friday;50.0
+Gambetta;Monday;27.4390243902439
+Gambetta;Saturday;33.17307692307692
+Gambetta;Sunday;22.193877551020407
+Gambetta;Thursday;19.444444444444443
+Gambetta;Tuesday;12.5
+Gambetta;Wednesday;12.5
+Halles Castellane;Friday;0.0
+Halles Castellane;Monday;0.0
+Halles Castellane;Saturday;0.0
+Halles Castellane;Sunday;0.0
+Halles Castellane;Thursday;0.0
+Halles Castellane;Tuesday;0.0
+Halles Castellane;Wednesday;0.0
+Hôtel de Ville;Friday;62.760416666666664
+Hôtel de Ville;Monday;77.59146341463415
+Hôtel de Ville;Saturday;68.02884615384616
+Hôtel de Ville;Sunday;77.8061224489796
+Hôtel de Ville;Thursday;55.324074074074076
+Hôtel de Ville;Tuesday;69.21875
+Hôtel de Ville;Wednesday;54.6875
+Les Aubes;Friday;56.25
+Les Aubes;Monday;62.5
+Les Aubes;Saturday;79.8076923076923
+Les Aubes;Sunday;84.43877551020408
+Les Aubes;Thursday;74.07407407407408
+Les Aubes;Tuesday;67.8125
+Les Aubes;Wednesday;75.0
+Louis Blanc;Friday;44.791666666666664
+Louis Blanc;Monday;31.554878048780488
+Louis Blanc;Saturday;11.057692307692308
+Louis Blanc;Sunday;8.801020408163266
+Louis Blanc;Thursday;13.88888888888889
+Louis Blanc;Tuesday;22.8125
+Louis Blanc;Wednesday;27.1875
+Médiathèque Emile Zola;Friday;39.322916666666664
+Médiathèque Emile Zola;Monday;3.048780487804878
+Médiathèque Emile Zola;Saturday;47.83653846153846
+Médiathèque Emile Zola;Sunday;7.653061224489796
+Médiathèque Emile Zola;Thursday;45.370370370370374
+Médiathèque Emile Zola;Tuesday;14.84375
+Médiathèque Emile Zola;Wednesday;35.78125
+Nombre d Or;Friday;24.479166666666668
+Nombre d Or;Monday;41.15853658536585
+Nombre d Or;Saturday;18.629807692307693
+Nombre d Or;Sunday;26.913265306122447
+Nombre d Or;Thursday;46.99074074074074
+Nombre d Or;Tuesday;49.84375
+Nombre d Or;Wednesday;51.25
+Observatoire;Friday;43.75
+Observatoire;Monday;24.390243902439025
+Observatoire;Saturday;37.5
+Observatoire;Sunday;30.612244897959183
+Observatoire;Thursday;34.72222222222222
+Observatoire;Tuesday;60.0
+Observatoire;Wednesday;91.5625
+Place Albert 1er - St Charles;Friday;36.72875
+Place Albert 1er - St Charles;Monday;28.72609756097561
+Place Albert 1er - St Charles;Saturday;49.78615384615385
+Place Albert 1er - St Charles;Sunday;26.076938775510204
+Place Albert 1er - St Charles;Thursday;42.3862962962963
+Place Albert 1er - St Charles;Tuesday;50.187
+Place Albert 1er - St Charles;Wednesday;63.242
+Plan Cabanes;Friday;43.75125
+Plan Cabanes;Monday;55.489024390243905
+Plan Cabanes;Saturday;40.22576923076924
+Plan Cabanes;Sunday;64.28775510204082
+Plan Cabanes;Thursday;31.790000000000003
+Plan Cabanes;Tuesday;35.415
+Plan Cabanes;Wednesday;29.373250000000002
+Port Marianne;Friday;57.8125
+Port Marianne;Monday;76.98170731707317
+Port Marianne;Saturday;66.46634615384616
+Port Marianne;Sunday;73.72448979591837
+Port Marianne;Thursday;72.45370370370371
+Port Marianne;Tuesday;65.0
+Port Marianne;Wednesday;59.6875
+Rondelet;Friday;31.25
+Rondelet;Monday;21.036585365853657
+Rondelet;Saturday;24.879807692307693
+Rondelet;Sunday;8.673469387755102
+Rondelet;Thursday;38.19444444444444
+Rondelet;Tuesday;48.59375
+Rondelet;Wednesday;32.8125
+Rue Jules Ferry - Gare Saint-Roch;Friday;47.22125
+Rue Jules Ferry - Gare Saint-Roch;Monday;30.490243902439026
+Rue Jules Ferry - Gare Saint-Roch;Saturday;21.315
+Rue Jules Ferry - Gare Saint-Roch;Sunday;11.90326530612245
+Rue Jules Ferry - Gare Saint-Roch;Thursday;48.76592592592593
+Rue Jules Ferry - Gare Saint-Roch;Tuesday;25.00025
+Rue Jules Ferry - Gare Saint-Roch;Wednesday;38.959500000000006
